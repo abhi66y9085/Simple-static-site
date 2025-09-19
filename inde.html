@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+ <html lang="en">
+     <head> 
+          <meta charset="UTF-8" />
+             <meta name="viewport" content="width=device-width, initial-scale=1" /> 
+               <title>Simple Static Website</title>
+                  <style> 
+                      body {
+                        font-family: Arial, sans-serif;       
+                        margin: 0;
+                        padding: 0;       
+                        background-color: #f4f4f4;     
+                    }         
+                    nav {       
+                        background-color: #333;       
+                        color: white;       
+                        padding: 10px 20px;       
+                        display: flex;       
+                        align-items: center;     
+                    }     
+                    nav .name {       
+                        font-size: 1.5em;       
+                        font-weight: bold;       
+                        margin-right: auto;     
+                    }     
+                    nav a {       
+                        color: white;       
+                        text-decoration: none;       
+                        margin-left: 20px;       
+                        font-size: 1em;     
+                    }     
+                    nav a:hover {       
+                        text-decoration: underline;     
+                    }
+    header {
+      background-color: #007bff;
+      color: rgb(159, 97, 97);
+      padding: 40px 20px;
+      text-align: center;
+      font-size: 2em;
+      font-weight: bold;
+    }
+   
+    .comparison {
+      background-color: white;
+      margin: 20px auto;
+      padding: 20px;
+      max-width: 700px;
+      border-radius: 8px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+      font-size: 1em;
+      color: #333;
+    }
+
+    footer {
+      background-color: #333;
+      color: rgb(242, 236, 236);
+      text-align: center;
+      padding: 15px 20px;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+    }
+  </style>
+
+</head> <body>   <nav>     <div class="name">Abhishek Kumar Singh</div>     <a href="#">Home</a>     <a href="#">About</a>     <a href="#">Contact</a>   </nav>
+  <header>
+    Welcome to Static site
+  </header>
+
+  <div class="comparison">
+    <strong>AWS S3 vs. Google Cloud Storage</strong>
+
+    AWS S3 offers highly scalable, durable object storage with extensive integration across AWS services and mature ecosystem support. Google Cloud Storage provides similar object storage capabilities with strong consistency, competitive pricing, and deep integration with Google’s AI and Big Data tools. Both platforms excel in durability and scalability, but AWS S3 typically leads in market adoption, while Google Cloud stands out for analytics integrations.
+  </div>
+
+  <footer>
+    © 2025 AK Groups. All rights reserved.
+  </footer>
+
+</body> 
+</html>
